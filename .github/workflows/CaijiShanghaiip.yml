@@ -3,7 +3,7 @@ permissions:
   contents: write
 on:
   schedule:
-    - cron: "01 5 * * *"
+    - cron: "05 16 * * *"
   workflow_dispatch:
 jobs:
   run-script:
